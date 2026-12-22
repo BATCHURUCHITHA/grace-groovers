@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grace Groovers — All-in-One Studio Landing Page</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="animations.js" defer></script>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div>
+      <a class="brand-link" href="#top">
+        <span class="brand-badge">G</span>
+        <span>Grace Groovers</span>
+      </a>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#top" aria-current="page">Home</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <a class="btn" href="#join">Join the Groove</a>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <!-- 1. Home Hero -->
+    <section id="hero" class="split-card" aria-labelledby="hero-heading">
+      <div>
+        <p class="eyebrow">Dance · Music · Community</p>
+        <h1 id="hero-heading">Move to the beat of your own groove.</h1>
+        <p class="lead-text">
+          Grace Groovers is a joyful dance and music studio where every body is welcome.
+          Learn, sweat, laugh and find your rhythm with people who feel like family.
+        </p>
+        <div class="action-row">
+          <a class="btn" href="#join">Join a free class</a>
+          <a class="btn btn-secondary" href="#schedule">View schedule</a>
+        </div>
+      </div>
+      <figure>
+        <img src="assets/home/hero-dancers.jpg" alt="Diverse group of dancers smiling and dancing together in a purple-lit studio" width="480">
+        <figcaption>FIND YOUR FLOW</figcaption>
+      </figure>
+    </section>
+
+    <div class="motto-band" aria-label="Studio motto">
+      DANCE &bull; GROOVE &bull; REPEAT &bull; DANCE &bull; GROOVE
+    </div>
+
+    <!-- 2. Classes Overview + Full Details -->
+    <section id="classes" class="section-block" aria-labelledby="classes-heading">
+      <p class="eyebrow">Our Classes</p>
+      <h2 id="classes-heading">Find your rhythm — every style, every level, one studio family.</h2>
+      <p class="lead-text">Explore our three signature class tracks designed to build confidence, musicality, and community connection at every age.</p>
+
+      <div class="card-grid-3 section-block">
+        <article class="studio-card">
+          <img src="assets/home/hip-hop-groove.jpg" alt="Hip-hop dancer posing on the studio floor under pink lighting" width="320">
+          <p class="eyebrow">Beginner · 60 Min</p>
+          <h3>Hip-Hop Groove</h3>
+          <p>Learn the foundations, freestyle basics and the confidence to own the floor.</p>
+          <p><a href="#hip-hop">Class details &rarr;</a></p>
+        </article>
+
+        <article class="studio-card">
+          <img src="assets/home/soul-and-funk.jpg" alt="Dancers in retro outfits grooving with a live drummer in the studio" width="320">
+          <p class="eyebrow">All Levels · 75 Min</p>
+          <h3>Soul &amp; Funk</h3>
+          <p>Feel-good grooves from the 70s to today, set to a live drummer.</p>
+          <p><a href="#soul-funk">Class details &rarr;</a></p>
+        </article>
+
+        <article class="studio-card">
+          <img src="assets/home/little-groovers.png" alt="Young kids dancing happily together in a bright sunlit dance studio" width="320">
+          <p class="eyebrow">Ages 5–10 · 45 Min</p>
+          <h3>Little Groovers</h3>
+          <p>Playful movement, rhythm games and big smiles for our youngest dancers.</p>
+          <p><a href="#little-groovers">Class details &rarr;</a></p>
+        </article>
+      </div>
+
+      <!-- Detailed Track Breakdowns -->
+      <article id="hip-hop" class="split-card">
+        <div>
+          <img src="assets/classes/hip-hop-class.jpg" alt="Hip-hop dancer practicing floor work under magenta lighting" width="420">
+        </div>
+        <div>
+          <p class="eyebrow">Beginner · 60 Min · Studio A</p>
+          <h3>Hip-Hop Groove</h3>
+          <p>Learn foundational grooves, bounce, isolation, and beginner-friendly choreography. No prior dance experience required &mdash; just bring clean sneakers and water.</p>
+          <ul class="detail-list">
+            <li><strong>Focus:</strong> Rhythm drills, footwork, and freestyle confidence</li>
+            <li><strong>Instructor:</strong> <a href="#maya">Maya Lin</a></li>
+            <li><strong>Next step:</strong> <a href="#schedule">See weekly times</a> &middot; <a href="#join">Book free trial</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="soul-funk" class="split-card">
+        <div>
+          <img src="assets/classes/soul-funk-class.jpg" alt="Dancers in retro attire grooving with a live studio drummer" width="420">
+        </div>
+        <div>
+          <p class="eyebrow">All Levels · 75 Min · Studio B</p>
+          <h3>Soul &amp; Funk</h3>
+          <p>Feel-good grooves from the 70s to today, accompanied by a live studio drummer. Connect directly with percussion and social circle jams.</p>
+          <ul class="detail-list">
+            <li><strong>Focus:</strong> Groove dynamics, partner rhythm, and live percussion musicality</li>
+            <li><strong>Instructor:</strong> <a href="#devon">Devon Brooks</a></li>
+            <li><strong>Next step:</strong> <a href="#schedule">See weekly times</a> &middot; <a href="#join">Book free trial</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="little-groovers" class="studio-card">
+        <p class="eyebrow">Ages 5–10 · 45 Min · Studio A</p>
+        <h3>Little Groovers</h3>
+        <p>Playful movement, rhythm games, and high-energy teamwork crafted for young dancers to discover coordination and creative confidence.</p>
+        <ul class="detail-list">
+          <li><strong>Focus:</strong> Musical games, balance, and group routines</li>
+          <li><strong>Instructor:</strong> <a href="#priya">Priya Nair</a></li>
+          <li><strong>Next step:</strong> <a href="#schedule">See weekend slots</a> &middot; <a href="#join">Book free trial</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Stats -->
+    <section id="stats" class="section-block" aria-labelledby="stats-heading">
+      <h2 id="stats-heading">A little more to love</h2>
+      <div class="card-grid-4">
+        <div class="stat-card"><span class="stat-value">12+</span>Weekly classes</div>
+        <div class="stat-card"><span class="stat-value">1,500</span>Happy dancers</div>
+        <div class="stat-card"><span class="stat-value">8</span>Pro instructors</div>
+        <div class="stat-card"><span class="stat-value">4.9</span>Average rating</div>
+      </div>
+    </section>
+
+    <!-- 3. Weekly Schedule -->
+    <section id="schedule" class="section-block section-divider" aria-labelledby="schedule-heading">
+      <div class="split-card">
+        <div>
+          <p class="eyebrow">Weekly Timetable</p>
+          <h2 id="schedule-heading">Studio Schedule &amp; Class Rooms</h2>
+          <p class="lead-text">Over 12 weekly sessions across Studio A (Main Floor) and Studio B (Live Lounge). First-time visitors attend any class free.</p>
+          <a class="btn" href="#join">Reserve your free class pass</a>
+        </div>
+        <figure>
+          <img src="assets/schedule/studio-rooms.png" alt="Studio A Main Floor and Studio B Live Lounge room guide" width="480">
+          <figcaption>Studio A (Main Floor) and Studio B (Live Lounge)</figcaption>
+        </figure>
+      </div>
+
+      <h3>Full Weekly Class Timetable</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Level / Age</th>
+              <th>Studio</th>
+              <th>Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>6:00 PM &ndash; 7:00 PM</td><td>Hip-Hop Groove</td><td>Beginner</td><td>Studio A</td><td>Maya Lin</td></tr>
+            <tr><td>Tuesday</td><td>7:15 PM &ndash; 8:30 PM</td><td>Soul &amp; Funk (Live Drums)</td><td>All Levels</td><td>Studio B</td><td>Devon Brooks</td></tr>
+            <tr><td>Wednesday</td><td>6:00 PM &ndash; 7:00 PM</td><td>Hip-Hop Groove</td><td>Beginner</td><td>Studio A</td><td>Maya Lin</td></tr>
+            <tr><td>Thursday</td><td>7:15 PM &ndash; 8:30 PM</td><td>Soul &amp; Funk (Live Drums)</td><td>All Levels</td><td>Studio B</td><td>Devon Brooks</td></tr>
+            <tr><td>Friday</td><td>6:00 PM &ndash; 7:00 PM</td><td>Hip-Hop Groove Jam</td><td>Beginner</td><td>Studio A</td><td>Maya Lin</td></tr>
+            <tr><td>Saturday</td><td>10:00 AM &ndash; 10:45 AM</td><td>Little Groovers</td><td>Ages 5&ndash;10</td><td>Studio A</td><td>Priya Nair</td></tr>
+            <tr><td>Sunday</td><td>10:00 AM &ndash; 10:45 AM</td><td>Little Groovers</td><td>Ages 5&ndash;10</td><td>Studio A</td><td>Priya Nair</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. About Us -->
+    <section id="about" class="section-block section-divider" aria-labelledby="about-heading">
+      <div class="split-card">
+        <div>
+          <p class="eyebrow">About Grace Groovers</p>
+          <h2 id="about-heading">Where every body finds its rhythm.</h2>
+          <p class="lead-text">Grace Groovers was created as a joyful dance and music studio where beginners, experienced dancers, and young kids feel equally at home. We believe movement is best shared with live music, welcoming teachers, and a supportive community.</p>
+          <div class="action-row">
+            <a class="btn" href="#instructors">Meet our 8 pro instructors</a>
+            <a class="btn btn-secondary" href="#gallery">Explore studio gallery</a>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/about/studio-community.jpg" alt="Grace Groovers students chatting and stretching together in a bright dance studio" width="480">
+          <figcaption>Our studio community after an evening groove session.</figcaption>
+        </figure>
+      </div>
+
+      <div class="studio-card">
+        <h3>Our Studio Philosophy</h3>
+        <ul class="detail-list">
+          <li><strong>12+ Weekly classes</strong> across hip-hop, soul, funk, and youth rhythm tracks.</li>
+          <li><strong>1,500 Happy dancers</strong> who have grooved on our studio floors.</li>
+          <li><strong>8 Pro instructors</strong> dedicated to encouraging, judgment-free coaching.</li>
+          <li><strong>4.9 Average rating</strong> across community feedback and reviews.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Instructors -->
+    <section id="instructors" class="section-block section-divider" aria-labelledby="instructors-heading">
+      <div class="split-card">
+        <div>
+          <p class="eyebrow">Pro Instructors</p>
+          <h2 id="instructors-heading">Meet the 8 artists leading every beat.</h2>
+          <p class="lead-text">Our instructors combine choreography, live musicality, and warm mentorship so every first-timer and returning dancer leaves smiling.</p>
+          <a class="btn" href="#join">Try a free class with our instructors</a>
+        </div>
+        <figure>
+          <img src="assets/instructors/instructors-team.jpg" alt="Grace Groovers team of dance instructors smiling together in the studio" width="480">
+          <figcaption>Grace Groovers Lead Teaching Collective</figcaption>
+        </figure>
+      </div>
+
+      <h3>Lead Faculty Profiles</h3>
+      <div class="card-grid-3">
+        <article id="maya" class="studio-card">
+          <h3>Maya Lin &mdash; Hip-Hop Groove Lead</h3>
+          <p><strong>Specialty:</strong> Beginner Foundations, Street Grooves &amp; Freestyle</p>
+          <p>10+ years teaching inclusive beginner hip-hop workshops focused on confidence and bounce.</p>
+        </article>
+        <article id="devon" class="studio-card">
+          <h3>Devon Brooks &mdash; Soul &amp; Funk Director</h3>
+          <p><strong>Specialty:</strong> 70s Funk, Soul Grooves &amp; Live Drummer Collaboration</p>
+          <p>Choreographer and rhythm coach pairing classic soul movement with live percussion.</p>
+        </article>
+        <article id="priya" class="studio-card">
+          <h3>Priya Nair &mdash; Little Groovers Lead</h3>
+          <p><strong>Specialty:</strong> Youth Rhythm (Ages 5&ndash;10) &amp; Creative Movement</p>
+          <p>Early-childhood movement educator making rhythm games joyful and memorable for kids.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Studio Gallery -->
+    <section id="gallery" class="section-block section-divider" aria-labelledby="gallery-heading">
+      <p class="eyebrow">Studio Gallery</p>
+      <h2 id="gallery-heading">Moments from the dance floor.</h2>
+      <p class="lead-text">Highlights from our weekly groove nights, seasonal community showcases, and post-class circles.</p>
+
+      <div class="card-grid-3 section-block">
+        <figure class="studio-card">
+          <img src="assets/gallery/studio-jam-night.jpg" alt="Group of dancers smiling and dancing together under purple studio lights" width="420">
+          <figcaption>Friday Night All-Studio Groove Jam</figcaption>
+        </figure>
+        <figure class="studio-card">
+          <img src="assets/gallery/community-circle.jpg" alt="Dancers sitting in a warm circle chatting and stretching after class" width="420">
+          <figcaption>Post-Class Community Cool-Down Circle</figcaption>
+        </figure>
+        <figure class="studio-card">
+          <img src="assets/gallery/showcase-stage.png" alt="Silhouetted dancers performing under magenta and violet stage spotlights" width="420">
+          <figcaption>Annual Grace Groovers Spotlight Showcase</figcaption>
+        </figure>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h3>Ready to find your groove?</h3>
+          <p style="margin:0;">Your first class is on us. No experience, no pressure, just good vibes.</p>
+        </div>
+        <a class="btn" href="#join">Claim my free class</a>
+      </div>
+    </section>
+
+    <!-- 7. Join the Groove (Free Class Pass) -->
+    <section id="join" class="section-block section-divider" aria-labelledby="join-heading">
+      <div class="split-card">
+        <div>
+          <p class="eyebrow">First Class Free</p>
+          <h2 id="join-heading">Claim your complimentary studio pass.</h2>
+          <p class="lead-text">Your first class is on us. No experience, no pressure, just good vibes. Pick your preferred class below and reserve your spot in under a minute.</p>
+        </div>
+        <figure>
+          <img src="assets/join/free-class-pass.png" alt="Grace Groovers Complimentary First Class Pass" width="460">
+          <figcaption>Valid for any first-time visitor at Grace Groovers.</figcaption>
+        </figure>
+      </div>
+
+      <div class="form-card">
+        <h3>Free Class Registration Form</h3>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Book Your First Class</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="dancer-name">Full Name</label>
+                <input type="text" id="dancer-name" name="dancer_name" placeholder="Your full name" required>
+              </div>
+              <div class="form-field">
+                <label for="dancer-email">Email Address</label>
+                <input type="email" id="dancer-email" name="dancer_email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-field">
+                <label for="track">Select Class</label>
+                <select id="track" name="track">
+                  <option value="hip-hop">Hip-Hop Groove (Beginner · 60 min)</option>
+                  <option value="soul-funk">Soul &amp; Funk (All Levels · 75 min)</option>
+                  <option value="little-groovers">Little Groovers (Ages 5–10 · 45 min)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="experience">Experience Level</label>
+                <select id="experience" name="experience">
+                  <option value="first-timer">First-timer (Never danced before)</option>
+                  <option value="casual">Casual mover</option>
+                  <option value="experienced">Experienced dancer</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="preferred-day">Preferred Day</label>
+                <input type="date" id="preferred-day" name="preferred_day">
+              </div>
+              <div class="action-row">
+                <button type="submit">Claim my free class</button>
+                <button class="btn-secondary" type="reset">Reset</button>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. Contact Us -->
+    <section id="contact" class="section-block section-divider" aria-labelledby="contact-heading">
+      <div class="split-card">
+        <div>
+          <p class="eyebrow">Contact Us</p>
+          <h2 id="contact-heading">Come dance with us or say hello.</h2>
+          <p class="lead-text">Have a question about private group bookings, kids classes, or studio passes? Send us a message below or stop by our studio reception.</p>
+        </div>
+        <figure>
+          <img src="assets/contact/dance-studio-space.jpg" alt="Grace Groovers studio reception desk and sunlit rehearsal room" width="480">
+          <figcaption>Grace Groovers Studio Lounge &amp; Main Dance Floor</figcaption>
+        </figure>
+      </div>
+
+      <div class="contact-grid">
+        <div class="form-card">
+          <h3>Send Us a Message</h3>
+          <form action="#" method="post">
+            <fieldset>
+              <legend>Your Message</legend>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="full-name">Full Name</label>
+                  <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-field">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+1 (555) 012-3456">
+                </div>
+                <div class="form-field">
+                  <label for="topic">Topic</label>
+                  <select id="topic" name="topic">
+                    <option value="general">General Studio Question</option>
+                    <option value="free-class">Free Class Inquiry</option>
+                    <option value="kids">Little Groovers (Ages 5–10)</option>
+                    <option value="events">Private Events &amp; Workshops</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+                </div>
+                <div class="action-row">
+                  <button type="submit">Send message</button>
+                  <button class="btn-secondary" type="reset">Clear form</button>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+
+        <div class="studio-card">
+          <h3>Studio Location &amp; Hours</h3>
+          <address style="font-style:normal; margin-bottom:1rem;">
+            <strong>Grace Groovers Studio</strong><br>
+            214 Rhythm Avenue, Suite 3B<br>
+            Email: <a href="mailto:hello@gracegroovers.example">hello@gracegroovers.example</a><br>
+            Phone: <a href="tel:+15550192834">+1 (555) 019-2834</a>
+          </address>
+          <h3>Opening Hours</h3>
+          <ul class="detail-list">
+            <li><strong>Monday &ndash; Friday:</strong> 9:00 AM &ndash; 9:30 PM</li>
+            <li><strong>Saturday:</strong> 9:00 AM &ndash; 6:00 PM</li>
+            <li><strong>Sunday:</strong> 10:00 AM &ndash; 4:00 PM</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p style="margin:0;"><strong>Grace Groovers</strong> &mdash; Dance. Music. Community.</p>
+      <p style="margin:0.25rem 0 0;">&copy; 2026 Grace Groovers. All rights reserved.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#join">Join the Groove</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a> &middot;
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a> &middot;
+      <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a>
+    </div>
+  </footer>
+
+</body>
+</html>
